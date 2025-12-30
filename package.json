@@ -1,0 +1,20 @@
+{
+  "name": "student-feedback-tracker",
+  "version": "1.0.0",
+  "description": "MERN Stack Student Feedback Tracker Application",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "server": "nodemon server/server.js",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": ["mern", "react", "express", "mongodb", "feedback", "student"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
